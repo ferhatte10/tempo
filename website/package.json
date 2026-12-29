@@ -18,7 +18,7 @@
 	},
 	"devDependencies": {
 		"@fontsource-variable/bricolage-grotesque": "5.3.1",
-		"@fontsource/atkinson-hyperlegible": "5.3.1",
+		"@fontsource/atkinson-hyperlegible": "6.0.0",
 		"@inlang/paraglide-js": "3.5.1",
 		"@inlang/plugin-message-format": "4.6.4",
 		"@lucide/svelte": "1.90.0",
