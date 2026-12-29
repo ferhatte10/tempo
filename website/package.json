@@ -17,7 +17,7 @@
 		"check": "node scripts/assets.js && paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide --strategy url baseLocale && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && node scripts/contrast.js"
 	},
 	"devDependencies": {
-		"@fontsource-variable/bricolage-grotesque": "5.3.1",
+		"@fontsource-variable/bricolage-grotesque": "6.0.0",
 		"@fontsource/atkinson-hyperlegible": "5.3.1",
 		"@inlang/paraglide-js": "3.5.1",
 		"@inlang/plugin-message-format": "4.6.4",
